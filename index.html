@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RestaurantPro | Fine Dining &amp; Elegant Cuisine</title>
+<meta name="description" content="RestaurantPro — an elegant, fully responsive restaurant website template with smooth animations, online reservation, menu showcase and gallery.">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500&amp;family=Jost:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- Styles -->
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🍽️%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<!-- ===== Preloader ===== -->
+<div class="preloader" id="preloader">
+  <div class="preloader-inner">
+    <span class="preloader-icon"><i class="fa-solid fa-utensils"></i></span>
+    <span class="preloader-text">RestaurantPro</span>
+  </div>
+</div>
+
+<!-- ===== Back to top ===== -->
+<button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<!-- ===== Floating reserve button (mobile) ===== -->
+<a href="#reservation" class="float-reserve"><i class="fa-solid fa-calendar-check"></i><span>Reserve</span></a>
+
+<!-- ===== Header ===== -->
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a href="#home" class="logo reveal" data-reveal="fade-right">
+      <i class="fa-solid fa-utensils"></i>
+      <span>Restaurant<em>Pro</em></span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <ul>
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+        <li><a href="#blog" class="nav-link">Blog</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <a href="#reservation" class="btn btn-primary btn-sm">Book a Table</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== Hero ===== -->
+<section class="hero" id="home">
+  <div class="hero-bg" style="background-image:url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1920&q=80')"></div>
+  <div class="hero-overlay"></div>
+
+  <div class="hero-shapes" aria-hidden="true">
+    <span class="leaf leaf-1"><i class="fa-solid fa-pepper-hot"></i></span>
+    <span class="leaf leaf-2"><i class="fa-solid fa-lemon"></i></span>
+    <span class="leaf leaf-3"><i class="fa-solid fa-wine-glass"></i></span>
+  </div>
+
+  <div class="container hero-content">
+    <p class="hero-kicker reveal" data-reveal="fade-up">Welcome to RestaurantPro</p>
+    <h1 class="hero-title">
+      <span class="reveal" data-reveal="fade-up" data-delay="100">Exceptional Taste,</span>
+      <span class="reveal accent" data-reveal="fade-up" data-delay="250">Unforgettable Moments</span>
+    </h1>
+    <p class="hero-desc reveal" data-reveal="fade-up" data-delay="400">
+      A refined dining experience crafted from the freshest ingredients, served in an atmosphere designed to delight every sense.
+    </p>
+    <div class="hero-btns reveal" data-reveal="fade-up" data-delay="550">
+      <a href="#menu" class="btn btn-primary">View Our Menu</a>
+      <a href="#reservation" class="btn btn-outline"><i class="fa-solid fa-calendar-check"></i> Book a Table</a>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-down" aria-label="Scroll down">
+    <span></span>
+  </a>
+</section>
+
+<!-- ===== About ===== -->
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div class="about-media reveal" data-reveal="fade-right">
+      <div class="about-img-main">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80" alt="Chef plating a gourmet dish">
+      </div>
+      <div class="about-badge">
+        <i class="fa-solid fa-award"></i>
+        <div>
+          <strong>25+</strong>
+          <span>Years of Excellence</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-content">
+      <p class="section-kicker reveal" data-reveal="fade-up">About Us</p>
+      <h2 class="section-title reveal" data-reveal="fade-up" data-delay="100">
+        Crafting Culinary <span class="accent">Stories</span> Since 1999
+      </h2>
+      <p class="about-text reveal" data-reveal="fade-up" data-delay="200">
+        RestaurantPro brings together the artistry of world-class chefs and the warmth of genuine hospitality.
+        Every dish is a story — rooted in tradition, elevated by innovation, and served with a passion for
+        creating unforgettable memories around the table.
+      </p>
+
+      <ul class="about-list reveal" data-reveal="fade-up" data-delay="300">
+        <li><i class="fa-solid fa-check"></i> Fresh, locally-sourced ingredients</li>
+        <li><i class="fa-solid fa-check"></i> Award-winning culinary team</li>
+        <li><i class="fa-solid fa-check"></i> Elegant, welcoming ambience</li>
+        <li><i class="fa-solid fa-check"></i> Private dining &amp; event catering</li>
+      </ul>
+
+      <div class="stats-row reveal" data-reveal="fade-up" data-delay="400">
+        <div class="stat">
+          <span class="stat-num" data-count="25">0</span><span class="stat-plus">+</span>
+          <p>Years Experience</p>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="120">0</span><span class="stat-plus">+</span>
+          <p>Menu Dishes</p>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="18">0</span>
+          <p>Expert Chefs</p>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="9800">0</span><span class="stat-plus">+</span>
+          <p>Happy Guests</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Features ===== -->
+<section class="features">
+  <div class="container features-grid">
+    <div class="feature-card reveal" data-reveal="fade-up" data-delay="0">
+      <div class="feature-icon"><i class="fa-solid fa-seedling"></i></div>
+      <h3>Fresh Ingredients</h3>
+      <p>Sourced daily from trusted local farms to guarantee freshness in every single bite.</p>
+    </div>
+    <div class="feature-card reveal" data-reveal="fade-up" data-delay="150">
+      <div class="feature-icon"><i class="fa-solid fa-hat-chef"></i></div>
+      <h3>Expert Chefs</h3>
+      <p>Our award-winning chefs blend tradition and creativity to craft signature dishes.</p>
+    </div>
+    <div class="feature-card reveal" data-reveal="fade-up" data-delay="300">
+      <div class="feature-icon"><i class="fa-solid fa-champagne-glasses"></i></div>
+      <h3>Elegant Ambience</h3>
+      <p>A refined interior designed to make every visit feel special and memorable.</p>
+    </div>
+    <div class="feature-card reveal" data-reveal="fade-up" data-delay="450">
+      <div class="feature-icon"><i class="fa-solid fa-truck-fast"></i></div>
+      <h3>Fast Delivery</h3>
+      <p>Enjoy restaurant-quality meals delivered hot and fresh, right to your door.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Menu ===== -->
+<section class="menu-section" id="menu">
+  <div class="container">
+    <div class="section-head center">
+      <p class="section-kicker reveal" data-reveal="fade-up">Our Menu</p>
+      <h2 class="section-title reveal" data-reveal="fade-up" data-delay="100">Discover Delicious <span class="accent">Dishes</span></h2>
+      <p class="section-desc reveal" data-reveal="fade-up" data-delay="200">
+        Hand-picked favorites from our seasonal menu — crafted with care, served with pride.
+      </p>
+    </div>
+
+    <div class="menu-tabs reveal" data-reveal="fade-up" data-delay="250">
+      <button class="tab-btn active" data-tab="starters">Starters</button>
+      <button class="tab-btn" data-tab="mains">Main Course</button>
+      <button class="tab-btn" data-tab="desserts">Desserts</button>
+      <button class="tab-btn" data-tab="drinks">Drinks</button>
+    </div>
+
+    <div class="menu-panels">
+      <div class="menu-panel active" data-panel="starters">
+        <div class="menu-list">
+          <div class="menu-item reveal" data-reveal="fade-up" data-delay="0">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Caesar_salad_%282%29.jpg/500px-Caesar_salad_%282%29.jpg" alt="Garden Fresh Salad">
+            <div class="menu-item-body">
+              <div class="menu-item-top"><h4>Garden Fresh Salad</h4><span class="dots"></span><span class="price">$12</span></div>
+              <p>Crisp greens, cherry tomatoes, feta &amp; house vinaigrette.</p>
+            </div>
+          </div>
+          <div class="menu-item reveal" data-reveal="fade-up" data-delay="100">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Tomato_soup%2C_plant-based_%2844040252791%29.jpg/500px-Tomato_soup%2C_plant-based_%2844040252791%29.jpg" alt="Creamy Tomato Soup">
+            <div class="menu-item-body">
+              <div class="menu-item-top"><h4>Creamy Tomato Soup</h4><span class="dots"></span><span class="price">$9</span></div>
+              <p>Slow-roasted tomatoes, basil oil &amp; a touch of cream.</p>
+            </div>
+          </div>
+          <div class="menu-item reveal" data-reveal="fade-up" data-delay="200">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Italy-Italia_Italian_Food_Fritto_misto_alla_piemontese_PxT.JPG/500px-Italy-Italia_Italian_Food_Fritto_misto_alla_piemontese_PxT.JPG" alt="Crispy Calamari">
+            <div class="menu-item-body">
+              <div class="menu-item-top"><h4>Crispy Calamari</h4><span class="dots"></span><span class="price">$15</span></div>
+              <p>Lightly fried, served with a zesty lemon aioli.</p>
+            </div>
+          </div>
+          <div class="menu-item reveal" data-reveal="fade-up" data-delay="300">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/2014_Bruschetta_The_Larder_Chiang_Mai.jpg/500px-2014_Bruschetta_The_Larder_Chiang_Mai.jpg" alt="Bruschetta Trio">
+            <div class="menu-item-body">
+              <div class="menu-item-top"><h4>Bruschetta Trio</h4><span class="dots"></span><span class="price">$11</span></div>
+              <p>Toasted sourdough with three seasonal toppings.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-panel" data-panel="mains">
+        <div class="menu-list">
+          <div class="menu-item reveal" data-reveal="fade-up" data-delay="0">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Beef_fillet_steak_with_mushrooms.jpg/500px-Beef_fillet_steak_with_mushrooms.jpg" alt="Grilled Ribeye Steak">
+            <div class="menu-item-body">
+              <div class="menu-item-top"><h4>Grilled Ribeye Steak</h4><span class="dots"></span><span class="price">$34</span></div>
+              <p>Char-grilled to perfection, herb butter &amp; roasted vegetables.</p>
+            </div>
+          </div>
+          <div class="menu-item reveal" data-reveal="fade-up" data-delay="100">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/The_Only_Original_Alfredo_Sauce_with_Butter_and_Parmesano-Reggiano_Cheese.png/500px-The_Only_Original_Alfredo_Sauce_with_Butter_and_Parmesano-Reggiano_Cheese.png" alt="Truffle Mushroom Pasta">
+            <div class="menu-item-body">
+              <div class="menu-item-top"><h4>Truffle Mushroom Pasta</h4><span class="dots"></span><span class="price">$24</span></div>
+              <p>Handmade tagliatelle, wild mushrooms &amp; black truffle cream.</p>
+            </div>
+          </div>
+          <div class="menu-item reveal" data-reveal="fade-up" data-delay="200">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/2014_smoked_salmon_and_egg_salad_toasted_baguette.JPG/500px-2014_smoked_salmon_and_egg_salad_toasted_baguette.JPG" alt="Pan-Seared Salmon">
+            <div class="menu-item-body">
+              <div class="menu-item-top"><h4>Pan-Seared Salmon</h4><span class="dots"></span><span class="price">$28</span></div>
+              <p>Crispy skin salmon, lemon butter sauce &amp; asparagus.</p>
+            </div>
+          </div>
+          <div class="menu-item reveal" data-reveal="fade-up" data-delay="300">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/RedDot_Burger.jpg/500px-RedDot_Burger.jpg" alt="Signature Gourmet Burger">
+            <div class="menu-item-body">
+              <div class="menu-item-top"><h4>Signature Gourmet Burger</h4><span class="dots"></span><span class="price">$19</span></div>
+              <p>Wagyu beef, aged cheddar, caramelized onion &amp; truffle aioli.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-panel" data-panel="desserts">
+        <div class="menu-list">
+          <div class="menu-item reveal" data-reveal="fade-up" data-delay="0">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Chocolate_Fondant.jpg/500px-Chocolate_Fondant.jpg" alt="Molten Chocolate Cake">
+            <div class="menu-item-body">
+              <div class="menu-item-top"><h4>Molten Chocolate Cake</h4><span class="dots"></span><span class="price">$10</span></div>
+              <p>Warm chocolate lava cake with vanilla bean ice cream.</p>
+            </div>
+          </div>
+          <div class="menu-item reveal" data-reveal="fade-up" data-delay="100">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Tiramisu_-_Raffaele_Diomede.jpg/500px-Tiramisu_-_Raffaele_Diomede.jpg" alt="Classic Tiramisu">
+            <div class="menu-item-body">
+              <div class="menu-item-top"><h4>Classic Tiramisu</h4><span class="dots"></span><span class="price">$9</span></div>
+              <p>Espresso-soaked ladyfingers layered with mascarpone cream.</p>
+            </div>
+          </div>
+          <div class="menu-item reveal" data-reveal="fade-up" data-delay="200">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Baked_cheesecake_with_raspberries_and_blueberries.jpg/500px-Baked_cheesecake_with_raspberries_and_blueberries.jpg" alt="New York Cheesecake">
+            <div class="menu-item-body">
+              <div class="menu-item-top"><h4>New York Cheesecake</h4><span class="dots"></span><span class="price">$9</span></div>
+              <p>Creamy baked cheesecake with a berry compote.</p>
+            </div>
+          </div>
+          <div class="menu-item reveal" data-reveal="fade-up" data-delay="300">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/2014_0531_Cr%C3%A8me_br%C3%BBl%C3%A9e_Doi_Mae_Salong_%28cropped%29.jpg/500px-2014_0531_Cr%C3%A8me_br%C3%BBl%C3%A9e_Doi_Mae_Salong_%28cropped%29.jpg" alt="Crème Brûlée">
+            <div class="menu-item-body">
+              <div class="menu-item-top"><h4>Crème Brûlée</h4><span class="dots"></span><span class="price">$11</span></div>
+              <p>Silky vanilla custard with a caramelized sugar crust.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-panel" data-panel="drinks">
+        <div class="menu-list">
+          <div class="menu-item reveal" data-reveal="fade-up" data-delay="0">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/15-09-26-RalfR-WLC-0084.jpg/500px-15-09-26-RalfR-WLC-0084.jpg" alt="Signature Cocktail">
+            <div class="menu-item-body">
+              <div class="menu-item-top"><h4>Signature Cocktail</h4><span class="dots"></span><span class="price">$14</span></div>
+              <p>House infused spirits, fresh citrus &amp; garden herbs.</p>
+            </div>
+          </div>
+          <div class="menu-item reveal" data-reveal="fade-up" data-delay="100">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Twisted_stem_glass.JPG/500px-Twisted_stem_glass.JPG" alt="Fine Red Wine">
+            <div class="menu-item-body">
+              <div class="menu-item-top"><h4>Reserve Red Wine</h4><span class="dots"></span><span class="price">$16</span></div>
+              <p>A rich, full-bodied glass from our curated cellar selection.</p>
+            </div>
+          </div>
+          <div class="menu-item reveal" data-reveal="fade-up" data-delay="200">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Bowle_Steinhude_2009_20090822_3.JPG/500px-Bowle_Steinhude_2009_20090822_3.JPG" alt="Fresh Fruit Mocktail">
+            <div class="menu-item-body">
+              <div class="menu-item-top"><h4>Fresh Fruit Mocktail</h4><span class="dots"></span><span class="price">$8</span></div>
+              <p>A refreshing blend of seasonal fruits &amp; sparkling soda.</p>
+            </div>
+          </div>
+          <div class="menu-item reveal" data-reveal="fade-up" data-delay="300">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Cappuccino_in_original.jpg/500px-Cappuccino_in_original.jpg" alt="Artisan Coffee">
+            <div class="menu-item-body">
+              <div class="menu-item-top"><h4>Artisan Coffee</h4><span class="dots"></span><span class="price">$6</span></div>
+              <p>Slow-brewed single origin beans, roasted in-house.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-cta reveal" data-reveal="fade-up">
+      <a href="#reservation" class="btn btn-primary">Reserve a Table <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Offer / Parallax Banner ===== -->
+<section class="offer-banner">
+  <div class="offer-bg" style="background-image:url('https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?auto=format&fit=crop&w=1920&q=80')"></div>
+  <div class="offer-overlay"></div>
+  <div class="container offer-content reveal" data-reveal="zoom-in">
+    <p class="section-kicker light">Weekend Special</p>
+    <h2>Get <span class="accent">20% Off</span> On Your First Reservation</h2>
+    <p>Book online today and treat yourself to an unforgettable culinary experience.</p>
+    <a href="#reservation" class="btn btn-primary">Claim Offer</a>
+  </div>
+</section>
+
+<!-- ===== Gallery ===== -->
+<section class="gallery-section" id="gallery">
+  <div class="container">
+    <div class="section-head center">
+      <p class="section-kicker reveal" data-reveal="fade-up">Gallery</p>
+      <h2 class="section-title reveal" data-reveal="fade-up" data-delay="100">A Feast for the <span class="accent">Eyes</span></h2>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item reveal" data-reveal="fade-up" data-delay="0">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Pizza-3007395.jpg/500px-Pizza-3007395.jpg" alt="Delicious pizza">
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+      <div class="gallery-item reveal" data-reveal="fade-up" data-delay="100">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=600&q=80" alt="Gourmet plating">
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+      <div class="gallery-item reveal" data-reveal="fade-up" data-delay="200">
+        <img src="https://images.unsplash.com/photo-1481833761820-0509d3217039?auto=format&fit=crop&w=600&q=80" alt="Restaurant table flat lay">
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+      <div class="gallery-item reveal" data-reveal="fade-up" data-delay="300">
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=600&q=80" alt="Restaurant interior">
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+      <div class="gallery-item reveal" data-reveal="fade-up" data-delay="400">
+        <img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?auto=format&fit=crop&w=600&q=80" alt="Restaurant ambience">
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+      <div class="gallery-item reveal" data-reveal="fade-up" data-delay="500">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/The_Only_Original_Alfredo_Sauce_with_Butter_and_Parmesano-Reggiano_Cheese.png/500px-The_Only_Original_Alfredo_Sauce_with_Butter_and_Parmesano-Reggiano_Cheese.png" alt="Pasta dish">
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Testimonials ===== -->
+<section class="testimonials" id="testimonials">
+  <div class="container">
+    <div class="section-head center">
+      <p class="section-kicker reveal" data-reveal="fade-up">Testimonials</p>
+      <h2 class="section-title reveal" data-reveal="fade-up" data-delay="100">What Our Guests <span class="accent">Say</span></h2>
+    </div>
+
+    <div class="testimonial-slider reveal" data-reveal="fade-up" data-delay="200">
+      <div class="testimonial-track" id="testimonialTrack">
+        <div class="testimonial-slide">
+          <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p>"An absolutely stunning dining experience. The flavors were bold, the service impeccable, and the ambience simply magical. We'll be back again and again."</p>
+          <div class="testimonial-author">
+            <img src="https://i.pravatar.cc/150?img=47" alt="Guest portrait">
+            <div><strong>Sarah Mitchell</strong><span>Food Blogger</span></div>
+          </div>
+        </div>
+        <div class="testimonial-slide">
+          <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p>"From the moment we walked in, the hospitality was outstanding. Every dish felt handcrafted with genuine care. Best steak I've had in years!"</p>
+          <div class="testimonial-author">
+            <img src="https://i.pravatar.cc/150?img=13" alt="Guest portrait">
+            <div><strong>James Carter</strong><span>Regular Guest</span></div>
+          </div>
+        </div>
+        <div class="testimonial-slide">
+          <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+          <p>"Perfect venue for our anniversary dinner. Elegant setting, attentive staff, and a dessert menu that stole the show. Highly recommend!"</p>
+          <div class="testimonial-author">
+            <img src="https://i.pravatar.cc/150?img=25" alt="Guest portrait">
+            <div><strong>Emily Rodriguez</strong><span>Verified Diner</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-controls">
+        <button id="testimonialPrev" aria-label="Previous testimonial"><i class="fa-solid fa-chevron-left"></i></button>
+        <div class="testimonial-dots" id="testimonialDots"></div>
+        <button id="testimonialNext" aria-label="Next testimonial"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Reservation ===== -->
+<section class="reservation" id="reservation">
+  <div class="reservation-bg" style="background-image:url('https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?auto=format&fit=crop&w=1600&q=80')"></div>
+  <div class="reservation-overlay"></div>
+
+  <div class="container reservation-grid">
+    <div class="reservation-info reveal" data-reveal="fade-right">
+      <p class="section-kicker light">Reservation</p>
+      <h2>Book Your Table <span class="accent">Online</span></h2>
+      <p>Reserve your spot for an evening of exceptional food and warm hospitality. We look forward to welcoming you.</p>
+
+      <ul class="reservation-contact">
+        <li><i class="fa-solid fa-phone"></i> <span>+1 (555) 123-4567</span></li>
+        <li><i class="fa-solid fa-location-dot"></i> <span>221B Culinary Ave, Flavor Town</span></li>
+        <li><i class="fa-solid fa-clock"></i> <span>Mon – Sun: 10:00 AM – 11:00 PM</span></li>
+      </ul>
+    </div>
+
+    <form class="reservation-form reveal" data-reveal="fade-left" id="reservationForm" novalidate>
+      <h3>Reserve a Table</h3>
+      <div class="form-row">
+        <div class="form-group">
+          <input type="text" id="resName" required placeholder=" ">
+          <label for="resName">Full Name</label>
+        </div>
+        <div class="form-group">
+          <input type="email" id="resEmail" required placeholder=" ">
+          <label for="resEmail">Email Address</label>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <input type="date" id="resDate" required placeholder=" ">
+          <label for="resDate">Date</label>
+        </div>
+        <div class="form-group">
+          <input type="time" id="resTime" required placeholder=" ">
+          <label for="resTime">Time</label>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <input type="number" id="resGuests" min="1" max="20" required placeholder=" ">
+          <label for="resGuests">Guests</label>
+        </div>
+        <div class="form-group">
+          <input type="tel" id="resPhone" required placeholder=" ">
+          <label for="resPhone">Phone Number</label>
+        </div>
+      </div>
+      <div class="form-group full">
+        <textarea id="resNote" rows="3" placeholder=" "></textarea>
+        <label for="resNote">Special Request (optional)</label>
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-block">
+        <span class="btn-text">Confirm Reservation</span>
+        <span class="btn-loader"></span>
+      </button>
+      <p class="form-success" id="formSuccess"><i class="fa-solid fa-circle-check"></i> Thank you! Your reservation request has been received.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ===== Blog ===== -->
+<section class="blog-section" id="blog">
+  <div class="container">
+    <div class="section-head center">
+      <p class="section-kicker reveal" data-reveal="fade-up">Our Blog</p>
+      <h2 class="section-title reveal" data-reveal="fade-up" data-delay="100">Latest News &amp; <span class="accent">Stories</span></h2>
+    </div>
+
+    <div class="blog-grid">
+      <article class="blog-card reveal" data-reveal="fade-up" data-delay="0">
+        <div class="blog-img">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=500&q=80" alt="Seasonal tasting menu">
+          <span class="blog-date">Aug <em>04</em></span>
+        </div>
+        <div class="blog-body">
+          <span class="blog-tag"><i class="fa-regular fa-user"></i> Chef Michael</span>
+          <h3>Our New Seasonal Tasting Menu Has Arrived</h3>
+          <p>Discover the inspiration behind our latest seven-course tasting journey.</p>
+          <a href="#" class="blog-link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+      <article class="blog-card reveal" data-reveal="fade-up" data-delay="150">
+        <div class="blog-img">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Twisted_stem_glass.JPG/500px-Twisted_stem_glass.JPG" alt="Wine pairing event">
+          <span class="blog-date">Jul <em>22</em></span>
+        </div>
+        <div class="blog-body">
+          <span class="blog-tag"><i class="fa-regular fa-user"></i> Sommelier Anna</span>
+          <h3>An Evening of Wine Pairing: What to Expect</h3>
+          <p>Join our curated wine tasting evening paired with five signature courses.</p>
+          <a href="#" class="blog-link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+      <article class="blog-card reveal" data-reveal="fade-up" data-delay="300">
+        <div class="blog-img">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Caesar_salad_%282%29.jpg/500px-Caesar_salad_%282%29.jpg" alt="Farm to table sourcing">
+          <span class="blog-date">Jul <em>10</em></span>
+        </div>
+        <div class="blog-body">
+          <span class="blog-tag"><i class="fa-regular fa-user"></i> Chef Michael</span>
+          <h3>Behind the Scenes: Our Farm-to-Table Journey</h3>
+          <p>Meet the local farmers who help bring the freshest ingredients to your plate.</p>
+          <a href="#" class="blog-link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Newsletter ===== -->
+<section class="newsletter">
+  <div class="container newsletter-inner reveal" data-reveal="zoom-in">
+    <div>
+      <h3>Subscribe to Our Newsletter</h3>
+      <p>Get the latest offers, events and menu updates straight to your inbox.</p>
+    </div>
+    <form class="newsletter-form" id="newsletterForm">
+      <input type="email" required placeholder="Enter your email address">
+      <button type="submit"><i class="fa-solid fa-paper-plane"></i> Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="site-footer" id="contact">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <a href="#home" class="logo footer-logo">
+        <i class="fa-solid fa-utensils"></i>
+        <span>Restaurant<em>Pro</em></span>
+      </a>
+      <p>Elegant dining crafted with passion. Join us for a memorable culinary journey filled with flavor and warmth.</p>
+      <div class="social-links">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#menu">Our Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reservation">Reservation</a></li>
+        <li><a href="#blog">Blog</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Opening Hours</h4>
+      <ul class="hours-list">
+        <li><span>Mon – Fri</span><span>10:00 – 22:00</span></li>
+        <li><span>Saturday</span><span>09:00 – 23:00</span></li>
+        <li><span>Sunday</span><span>09:00 – 21:00</span></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contact Info</h4>
+      <ul class="contact-list">
+        <li><i class="fa-solid fa-location-dot"></i> 221B Culinary Ave, Flavor Town</li>
+        <li><i class="fa-solid fa-phone"></i> +1 (555) 123-4567</li>
+        <li><i class="fa-solid fa-envelope"></i> hello@restaurantpro.com</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>&copy; <span id="year"></span> RestaurantPro. All Rights Reserved.</p>
+      <p>Crafted with <i class="fa-solid fa-heart"></i> for food lovers everywhere.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== Lightbox Modal ===== -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+  <img alt="" id="lightboxImg">
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
